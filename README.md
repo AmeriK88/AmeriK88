@@ -105,10 +105,9 @@ I don't just code features.
 <!--START_SECTION:waka-->
 
 ```txt
-Python       3 hrs 2 mins          ████████████▓░░░░░░░░░░░░   50.97 %
-Bash         2 hrs 36 mins         ███████████░░░░░░░░░░░░░░   43.77 %
-JavaScript   14 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 %
-Markdown     4 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.15 %
+Bash         2 hrs 12 mins         █████████████▓░░░░░░░░░░░   54.28 %
+Python       1 hr 37 mins          ██████████░░░░░░░░░░░░░░░   39.73 %
+JavaScript   14 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.99 %
 HTML         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 ```
 

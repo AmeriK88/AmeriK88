@@ -105,11 +105,9 @@ I don't just code features.
 <!--START_SECTION:waka-->
 
 ```txt
-JavaScript   2 mins                ████████████████████▒░░░░   81.37 %
-Text         0 secs                ██▒░░░░░░░░░░░░░░░░░░░░░░   08.76 %
-Bash         0 secs                █▒░░░░░░░░░░░░░░░░░░░░░░░   04.87 %
-Git Config   0 secs                █░░░░░░░░░░░░░░░░░░░░░░░░   04.29 %
-Other        0 secs                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.72 %
+Text         0 secs                ████████████████░░░░░░░░░   63.64 %
+Git Config   0 secs                ███████▓░░░░░░░░░░░░░░░░░   31.16 %
+Other        0 secs                █▒░░░░░░░░░░░░░░░░░░░░░░░   05.20 %
 ```
 
 <!--END_SECTION:waka-->

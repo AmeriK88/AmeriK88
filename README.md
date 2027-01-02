@@ -105,9 +105,7 @@ I don't just code features.
 <!--START_SECTION:waka-->
 
 ```txt
-Text         0 secs                ████████████████░░░░░░░░░   63.64 %
-Git Config   0 secs                ███████▓░░░░░░░░░░░░░░░░░   31.16 %
-Other        0 secs                █▒░░░░░░░░░░░░░░░░░░░░░░░   05.20 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
